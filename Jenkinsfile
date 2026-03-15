@@ -5,14 +5,14 @@ pipeline {
 
         stage('Build') {
             steps {
-                sh 'mvn clean'
-                sh 'mvn compile'
+             sh '/opt/homebrew/bin/mvn clean'
+             sh '/opt/homebrew/bin/mvn compile'
             }
         }
 
         stage('Package') {
             steps {
-                sh 'mvn package'
+                sh '/opt/homebrew/bin/mvn package'
             }
         }
 
